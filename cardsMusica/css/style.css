@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: black;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.card{
+    position: relative;
+    width: 350px;
+    border: 1px #cccccc solid;
+    border-radius: 5px;
+}
+.card-img {
+  width: 100%;
+  border-radius: 10px;
+}
+.container-text{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px;
+    color: white;
+}
+.card-titleA{
+    font-size: 23px;
+}
+.icon-img {
+  width: 60px;
+}
+.card-despcrition{
+    margin-block: 40px;
+    text-align: justify;
+}
+
+audio {
+  display: block;  
+  margin: 20px auto;
+  width: 80%;          
+  max-width: 400px;   
+}
+
+audio::-webkit-media-controls-panel {
+    background-color: transparent; /* Cor de fundo do painel */
+  }
+  audio::-webkit-media-controls-play-button,
+  audio::-webkit-media-controls-timeline {
+    background-color: transparent; /* Cor do botão e da timeline */
+  }

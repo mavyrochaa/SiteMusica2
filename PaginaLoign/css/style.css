@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  background-color: black;
+}
+
+.topo {
+  background-color: #3b0a57;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+}
+
+.ajuda {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.conteudo {
+  position: relative;
+  flex: 1;
+  display: flex;
+  background-image: url('../img/EscutaÊ\ \(1\).png');
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  padding: 40px;
+}
+
+.imagem-fundo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.esquerda {
+  background-color: #ba4aff;
+  color: black;
+  padding: 60px 50px;
+  border-radius: 15px;
+  width: 380px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  position: relative;
+}
+
+.esquerda h2 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.esquerda p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.direita {
+  background-color: #4a0078;
+  padding: 50px 40px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  position: relative;
+}
+
+.direita h3 {
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+button {
+  background-color: #ba4aff;
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #d16cff;
+}
+
+.cadastro {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.cadastro a {
+  color: #ba4aff;
+  font-weight: bold;
+}
+
+.logo-baixo {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-baixo img {
+  width: 60px;
+  height: 60px;
+  margin-right: 5px;
+}
